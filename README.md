@@ -3,7 +3,7 @@ ANALISIS KLASTERISASI KOMENTAR YOUTUBE: DBSCAN VS K-MEDOIDS
 Repositori ini berisi implementasi kode program untuk penelitian skripsi yang berjudul:
 
 "Perbandingan Metode DBSCAN dan K-Medoids untuk Klasterisasi Komentar
-Sumber Belajar Online Multibahasa"
+Sumber Belajar Online"
 
 Penelitian ini bertujuan untuk menerapkan konsep Learning Analytics pada
 video tutorial pemrograman di YouTube dengan mengelompokkan komentar
